@@ -16,7 +16,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-10-29T06:10:45Z",
-            "open_issues": 122,
+            "open_issues": 123,
             "owner": "BradyFU",
             "repo": "Awesome-Multimodal-Large-Language-Models",
             "stars": 18098,
@@ -51,7 +51,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-10-29T06:10:45Z",
-            "open_issues": 122,
+            "open_issues": 123,
             "owner": "BradyFU",
             "repo": "Awesome-Multimodal-Large-Language-Models",
             "stars": 18098,
@@ -89,7 +89,7 @@
             "open_issues": 7,
             "owner": "yoloytang",
             "repo": "Awesome-LLMs-for-Video-Understanding",
-            "stars": 3308,
+            "stars": 3307,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:28.892Z"
@@ -140,7 +140,7 @@
             "open_issues": 5,
             "owner": "MenghaoGuo",
             "repo": "Awesome-Vision-Attentions",
-            "stars": 2848,
+            "stars": 2847,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:28.892Z"
@@ -161,7 +161,7 @@
             "open_issues": 1,
             "owner": "Yutong-Zhou-cv",
             "repo": "Awesome-Text-to-Image",
-            "stars": 2444,
+            "stars": 2445,
             "topics": [
               "awseome-list",
               "generative-adversarial-network",
@@ -285,7 +285,7 @@
             "open_issues": 2,
             "owner": "PRIV-Creation",
             "repo": "Awesome-Controllable-T2I-Diffusion-Models",
-            "stars": 1112,
+            "stars": 1113,
             "topics": [
               "awesome",
               "awesome-list",
@@ -433,7 +433,7 @@
             "open_issues": 14,
             "owner": "reasoning-survey",
             "repo": "Awesome-Reasoning-Foundation-Models",
-            "stars": 664,
+            "stars": 665,
             "topics": [
               "foundation-models",
               "llm",
@@ -597,7 +597,7 @@
             "open_issues": 0,
             "owner": "swordlidev",
             "repo": "Efficient-Multimodal-LLMs-Survey",
-            "stars": 388,
+            "stars": 389,
             "topics": [
               "efficient",
               "llm",
@@ -1421,7 +1421,7 @@
                     "open_issues": 202,
                     "owner": "microsoft",
                     "repo": "Swin-Transformer",
-                    "stars": 16083,
+                    "stars": 16085,
                     "topics": [
                       "ade20k",
                       "image-classification",
@@ -1451,7 +1451,7 @@
                     "open_issues": 202,
                     "owner": "microsoft",
                     "repo": "Swin-Transformer",
-                    "stars": 16083,
+                    "stars": 16085,
                     "topics": [
                       "ade20k",
                       "image-classification",
@@ -1481,7 +1481,7 @@
                     "open_issues": 138,
                     "owner": "google-research",
                     "repo": "vision_transformer",
-                    "stars": 12787,
+                    "stars": 12788,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -3289,7 +3289,7 @@
                     "open_issues": 273,
                     "owner": "open-mmlab",
                     "repo": "mmpretrain",
-                    "stars": 3865,
+                    "stars": 3864,
                     "topics": [
                       "beit",
                       "clip",
@@ -3328,7 +3328,7 @@
                     "open_issues": 108,
                     "owner": "mit-han-lab",
                     "repo": "efficientvit",
-                    "stars": 3379,
+                    "stars": 3380,
                     "topics": [
                       "deep-compression-autoencoder",
                       "efficient-diffusion-model",
@@ -3358,7 +3358,7 @@
                     "open_issues": 3,
                     "owner": "apple-aiml-research",
                     "repo": "ml-fastvit",
-                    "stars": 2047,
+                    "stars": 2048,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -3553,7 +3553,7 @@
                     "open_issues": 55,
                     "owner": "microsoft",
                     "repo": "Tutel",
-                    "stars": 1029,
+                    "stars": 1030,
                     "topics": [
                       "deepseek",
                       "llm",
@@ -4944,7 +4944,7 @@
                     "open_issues": 186,
                     "owner": "OpenGVLab",
                     "repo": "InternImage",
-                    "stars": 2860,
+                    "stars": 2859,
                     "topics": [
                       "backbone",
                       "deformable-convolution",
@@ -5622,7 +5622,7 @@
                     "open_issues": 273,
                     "owner": "openai",
                     "repo": "CLIP",
-                    "stars": 34684,
+                    "stars": 34690,
                     "topics": [
                       "deep-learning",
                       "machine-learning"
@@ -5646,7 +5646,7 @@
                     "open_issues": 1351,
                     "owner": "facebookresearch",
                     "repo": "fairseq",
-                    "stars": 32207,
+                    "stars": 32209,
                     "topics": [
                       "artificial-intelligence",
                       "python",
@@ -5671,7 +5671,7 @@
                     "open_issues": 691,
                     "owner": "microsoft",
                     "repo": "unilm",
-                    "stars": 22252,
+                    "stars": 22254,
                     "topics": [
                       "beit",
                       "beit-3",
@@ -5713,7 +5713,7 @@
                     "open_issues": 691,
                     "owner": "microsoft",
                     "repo": "unilm",
-                    "stars": 22252,
+                    "stars": 22254,
                     "topics": [
                       "beit",
                       "beit-3",
@@ -5755,7 +5755,7 @@
                     "open_issues": 138,
                     "owner": "google-research",
                     "repo": "vision_transformer",
-                    "stars": 12787,
+                    "stars": 12788,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -5818,7 +5818,7 @@
                     "open_issues": 273,
                     "owner": "open-mmlab",
                     "repo": "mmpretrain",
-                    "stars": 3865,
+                    "stars": 3864,
                     "topics": [
                       "beit",
                       "clip",
@@ -6360,7 +6360,7 @@
                     "open_issues": 7,
                     "owner": "megvii-research",
                     "repo": "RevCol",
-                    "stars": 265,
+                    "stars": 266,
                     "topics": [
                       "cnn",
                       "computer-vision",
@@ -8809,7 +8809,7 @@
                     "open_issues": 138,
                     "owner": "google-research",
                     "repo": "vision_transformer",
-                    "stars": 12787,
+                    "stars": 12788,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -9161,7 +9161,7 @@
                     "open_issues": 111,
                     "owner": "hustvl",
                     "repo": "Vim",
-                    "stars": 3912,
+                    "stars": 3911,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -9182,7 +9182,7 @@
                     "open_issues": 270,
                     "owner": "MzeroMiko",
                     "repo": "VMamba",
-                    "stars": 3248,
+                    "stars": 3247,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -9203,7 +9203,7 @@
                     "open_issues": 243,
                     "owner": "yuweihao",
                     "repo": "MambaOut",
-                    "stars": 2722,
+                    "stars": 2723,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -9224,7 +9224,7 @@
                     "open_issues": 62,
                     "owner": "facebookresearch",
                     "repo": "ConvNeXt-V2",
-                    "stars": 2068,
+                    "stars": 2067,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -9272,7 +9272,7 @@
                     "open_issues": 16,
                     "owner": "microsoft",
                     "repo": "FocalNet",
-                    "stars": 748,
+                    "stars": 749,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -9584,7 +9584,7 @@
                 "open_issues": 138,
                 "owner": "google-research",
                 "repo": "vision_transformer",
-                "stars": 12787,
+                "stars": 12788,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:28.892Z"
@@ -10274,7 +10274,7 @@
                     "open_issues": 66,
                     "owner": "IDEA-Research",
                     "repo": "MaskDINO",
-                    "stars": 1575,
+                    "stars": 1574,
                     "topics": [
                       "instance-segmentation",
                       "object-detection",
@@ -10300,7 +10300,7 @@
                     "open_issues": 83,
                     "owner": "czczup",
                     "repo": "ViT-Adapter",
-                    "stars": 1511,
+                    "stars": 1510,
                     "topics": [
                       "adapter",
                       "object-detection",
@@ -11620,7 +11620,7 @@
                 "open_issues": 16,
                 "owner": "zeliu98",
                 "repo": "Group-Free-3D",
-                "stars": 256,
+                "stars": 255,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:28.892Z"
@@ -12359,7 +12359,7 @@
                 "open_issues": 314,
                 "owner": "google-research",
                 "repo": "scenic",
-                "stars": 3850,
+                "stars": 3851,
                 "topics": [
                   "attention",
                   "computer-vision",
@@ -13164,10 +13164,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-05-28T07:28:31Z",
-                    "open_issues": 938,
+                    "open_issues": 940,
                     "owner": "PaddlePaddle",
                     "repo": "PaddleDetection",
-                    "stars": 14502,
+                    "stars": 14503,
                     "topics": [
                       "blazeface",
                       "deepsort",
@@ -13209,7 +13209,7 @@
                     "open_issues": 21,
                     "owner": "facebookresearch",
                     "repo": "CutLER",
-                    "stars": 1078,
+                    "stars": 1079,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -13565,7 +13565,7 @@
                     "open_issues": 1967,
                     "owner": "open-mmlab",
                     "repo": "mmdetection",
-                    "stars": 33062,
+                    "stars": 33063,
                     "topics": [
                       "cascade-rcnn",
                       "convnext",
@@ -13607,7 +13607,7 @@
                     "open_issues": 421,
                     "owner": "AILab-CVC",
                     "repo": "YOLO-World",
-                    "stars": 6629,
+                    "stars": 6630,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -13628,7 +13628,7 @@
                     "open_issues": 18,
                     "owner": "IDEA-Research",
                     "repo": "T-Rex",
-                    "stars": 2720,
+                    "stars": 2719,
                     "topics": [
                       "interactive",
                       "object-counting",
@@ -13949,7 +13949,7 @@
                     "open_issues": 4,
                     "owner": "orrzohar",
                     "repo": "PROB",
-                    "stars": 152,
+                    "stars": 153,
                     "topics": [
                       "computer-vision",
                       "object-detection",
@@ -14610,7 +14610,7 @@
                     "open_issues": 12,
                     "owner": "real-stanford",
                     "repo": "cow",
-                    "stars": 159,
+                    "stars": 160,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -14684,7 +14684,7 @@
                     "open_issues": 314,
                     "owner": "google-research",
                     "repo": "scenic",
-                    "stars": 3850,
+                    "stars": 3851,
                     "topics": [
                       "attention",
                       "computer-vision",
@@ -15114,7 +15114,7 @@
                     "open_issues": 9,
                     "owner": "wgcban",
                     "repo": "ChangeFormer",
-                    "stars": 631,
+                    "stars": 632,
                     "topics": [
                       "attention-mechanism",
                       "change-detection",
@@ -15398,7 +15398,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-02-05T16:49:17Z",
-                "open_issues": 32,
+                "open_issues": 34,
                 "owner": "PaddlePaddle",
                 "repo": "PaddleSeg",
                 "stars": 9419,
@@ -15434,7 +15434,7 @@
                 "open_issues": 110,
                 "owner": "NVlabs",
                 "repo": "SegFormer",
-                "stars": 3724,
+                "stars": 3727,
                 "topics": [
                   "ade20k",
                   "cityscapes",
@@ -15987,7 +15987,7 @@
                 "open_issues": 136,
                 "owner": "LiheYoung",
                 "repo": "Depth-Anything",
-                "stars": 8260,
+                "stars": 8261,
                 "topics": [
                   "depth-estimation",
                   "image-synthesis",
@@ -16107,7 +16107,7 @@
                 "open_issues": 36,
                 "owner": "TRI-ML",
                 "repo": "vidar",
-                "stars": 639,
+                "stars": 640,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:28.892Z"
@@ -16375,10 +16375,10 @@
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
                     "last_commit": "2024-09-18T17:46:55Z",
-                    "open_issues": 600,
+                    "open_issues": 599,
                     "owner": "facebookresearch",
                     "repo": "segment-anything",
-                    "stars": 55206,
+                    "stars": 55212,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -16425,11 +16425,11 @@
                     "id": 199509705,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-30T20:02:20Z",
-                    "open_issues": 441,
+                    "last_commit": "2026-12-01T19:54:25Z",
+                    "open_issues": 442,
                     "owner": "autogluon",
                     "repo": "autogluon",
-                    "stars": 10854,
+                    "stars": 10856,
                     "topics": [
                       "autogluon",
                       "automated-machine-learning",
@@ -16471,7 +16471,7 @@
                     "open_issues": 145,
                     "owner": "CASIA-LMC-Lab",
                     "repo": "FastSAM",
-                    "stars": 8451,
+                    "stars": 8452,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -16492,7 +16492,7 @@
                     "open_issues": 119,
                     "owner": "ChaoningZhang",
                     "repo": "MobileSAM",
-                    "stars": 5941,
+                    "stars": 5945,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -16513,7 +16513,7 @@
                     "open_issues": 119,
                     "owner": "ChaoningZhang",
                     "repo": "MobileSAM",
-                    "stars": 5941,
+                    "stars": 5945,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -16583,7 +16583,7 @@
                     "open_issues": 108,
                     "owner": "mit-han-lab",
                     "repo": "efficientvit",
-                    "stars": 3379,
+                    "stars": 3380,
                     "topics": [
                       "deep-compression-autoencoder",
                       "efficient-diffusion-model",
@@ -16655,7 +16655,7 @@
                     "open_issues": 29,
                     "owner": "chongzhou96",
                     "repo": "EdgeSAM",
-                    "stars": 1183,
+                    "stars": 1184,
                     "topics": [
                       "coreml",
                       "on-device-ai",
@@ -17061,7 +17061,7 @@
                     "open_issues": 5,
                     "owner": "timojl",
                     "repo": "clipseg",
-                    "stars": 1337,
+                    "stars": 1338,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -19092,7 +19092,7 @@
                     "open_issues": 60,
                     "owner": "baaivision",
                     "repo": "Painter",
-                    "stars": 2596,
+                    "stars": 2597,
                     "topics": [
                       "cvpr2023",
                       "generalist-model",
@@ -20494,10 +20494,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-25T12:42:30Z",
-                    "open_issues": 4,
+                    "open_issues": 5,
                     "owner": "drprojects",
                     "repo": "superpoint_transformer",
-                    "stars": 1071,
+                    "stars": 1073,
                     "topics": [
                       "3d",
                       "3dv2024",
@@ -20537,7 +20537,7 @@
                     "open_issues": 35,
                     "owner": "Jumpat",
                     "repo": "SegmentAnythingin3D",
-                    "stars": 1031,
+                    "stars": 1032,
                     "topics": [
                       "3d",
                       "3d-segmentation",
@@ -20566,7 +20566,7 @@
                     "open_issues": 74,
                     "owner": "Jumpat",
                     "repo": "SegAnyGAussians",
-                    "stars": 1014,
+                    "stars": 1015,
                     "topics": [
                       "3d-segmentation",
                       "computer-vision",
@@ -21779,7 +21779,7 @@
                     "open_issues": 445,
                     "owner": "facebookresearch",
                     "repo": "SlowFast",
-                    "stars": 7453,
+                    "stars": 7454,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -21800,7 +21800,7 @@
                     "open_issues": 314,
                     "owner": "google-research",
                     "repo": "scenic",
-                    "stars": 3850,
+                    "stars": 3851,
                     "topics": [
                       "attention",
                       "computer-vision",
@@ -21922,7 +21922,7 @@
                     "open_issues": 14,
                     "owner": "lucidrains",
                     "repo": "TimeSformer-pytorch",
-                    "stars": 731,
+                    "stars": 730,
                     "topics": [
                       "artificial-intelligence",
                       "attention-mechanism",
@@ -22012,7 +22012,7 @@
                     "open_issues": 15,
                     "owner": "OpenGVLab",
                     "repo": "video-mamba-suite",
-                    "stars": 297,
+                    "stars": 298,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -23057,7 +23057,7 @@
                 "open_issues": 314,
                 "owner": "google-research",
                 "repo": "scenic",
-                "stars": 3850,
+                "stars": 3851,
                 "topics": [
                   "attention",
                   "computer-vision",
@@ -23086,7 +23086,7 @@
                 "open_issues": 314,
                 "owner": "google-research",
                 "repo": "scenic",
-                "stars": 3850,
+                "stars": 3851,
                 "topics": [
                   "attention",
                   "computer-vision",
@@ -23799,7 +23799,7 @@
                 "open_issues": 11,
                 "owner": "hkchengrex",
                 "repo": "Cutie",
-                "stars": 1136,
+                "stars": 1137,
                 "topics": [
                   "computer-vision",
                   "cvpr2024",
@@ -24143,7 +24143,7 @@
                 "open_issues": 21,
                 "owner": "facebookresearch",
                 "repo": "CutLER",
-                "stars": 1078,
+                "stars": 1079,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:28.892Z"
@@ -24825,7 +24825,7 @@
                     "open_issues": 9,
                     "owner": "hkchengrex",
                     "repo": "Tracking-Anything-with-DEVA",
-                    "stars": 1525,
+                    "stars": 1526,
                     "topics": [
                       "deep-learning",
                       "iccv2023",
@@ -25737,7 +25737,7 @@
                     "open_issues": 1,
                     "owner": "Visual-AI",
                     "repo": "froster",
-                    "stars": 103,
+                    "stars": 104,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -26045,7 +26045,7 @@
                     "open_issues": 3,
                     "owner": "Shahzadnit",
                     "repo": "EZ-CLIP",
-                    "stars": 24,
+                    "stars": 25,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -26178,7 +26178,7 @@
                     "open_issues": 63,
                     "owner": "facebookresearch",
                     "repo": "jepa",
-                    "stars": 4215,
+                    "stars": 4216,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -26199,7 +26199,7 @@
                     "open_issues": 52,
                     "owner": "MCG-NJU",
                     "repo": "VideoMAE",
-                    "stars": 1818,
+                    "stars": 1820,
                     "topics": [
                       "action-recognition",
                       "mae",
@@ -26283,7 +26283,7 @@
                     "open_issues": 14,
                     "owner": "facebookresearch",
                     "repo": "mae_st",
-                    "stars": 376,
+                    "stars": 377,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:28.892Z"
@@ -27109,11 +27109,11 @@
                     "id": 151619717,
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-30T23:25:38Z",
+                    "last_commit": "2026-12-02T11:08:00Z",
                     "open_issues": 2026,
                     "owner": "google-research",
                     "repo": "google-research",
-                    "stars": 39610,
+                    "stars": 39628,
                     "topics": [
                       "ai",
                       "machine-learning",
@@ -27134,7 +27134,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:15:40.708Z",
+    "last_updated": "2026-12-02T11:59:48.743Z",
     "original_repository_info": {
       "archived": false,
       "description": "An ultimately comprehensive paper list of Vision Transformer/Attention, including papers, codes, and related websites",
